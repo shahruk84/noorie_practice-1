@@ -1,2 +1,2 @@
 I am learning Git push and pull
-i want to understand push anf pull 
+ 
