@@ -1,0 +1,3 @@
+vpc_cidr = "172.31.0.0/16"
+vpc_tag_name = "test_vpc_tag"
+bucket_name = "terraform-s3-bucket-testing"
