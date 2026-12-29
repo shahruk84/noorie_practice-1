@@ -2,7 +2,7 @@
 
 variable "vpc_cidr" {
   type    = string
-  description = "Enter the VPC CIDR Value."
+  description = "Enter the VPC CIDR Value more than 2000 ...."
   default = "172.31.0.0/16"
 }
 
